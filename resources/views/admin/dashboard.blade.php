@@ -5,6 +5,11 @@
 @section('content')
 <div class="page-header">
     <h1 class="page-title">Admin Dashboard</h1>
+
+    <a href="{{ route('admin.sales') }}" class="btn btn-primary">
+        <i class="fas fa-chart-line"></i> View Sales
+    </a>
+
     <a href="{{ route('admin.announcements.create') }}" class="btn btn-primary">
         <i class="fas fa-bullhorn"></i> Send Announcement
     </a>

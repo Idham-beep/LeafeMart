@@ -276,36 +276,4 @@
     </form>
 </div>
 
-<!-- Team -->
-<div class="card" style="margin-top: 30px;">
-    <h3 style="color: var(--primary-dark); margin-bottom: 20px; text-align: center;"><i class="fas fa-users"></i> Development Team</h3>
-    
-    <div class="about-team-grid">
-        <div>
-            <div class="team-icon" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">G</div>
-            <div class="team-name" style="font-weight: 500;">Ghassan</div>
-            <div class="team-id" style="color: var(--gray-400); font-size: 12px;">2112819</div>
-        </div>
-        <div>
-            <div class="team-icon" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">A</div>
-            <div class="team-name" style="font-weight: 500;">Ahmad Danish</div>
-            <div class="team-id" style="color: var(--gray-400); font-size: 12px;">2310789</div>
-        </div>
-        <div>
-            <div class="team-icon" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">N</div>
-            <div class="team-name" style="font-weight: 500;">Naila Saleem</div>
-            <div class="team-id" style="color: var(--gray-400); font-size: 12px;">2312934</div>
-        </div>
-        <div>
-            <div class="team-icon" style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">I</div>
-            <div class="team-name" style="font-weight: 500;">Idham Zakwan</div>
-            <div class="team-id" style="color: var(--gray-400); font-size: 12px;">2318121</div>
-        </div>
-        <div>
-            <img class="team-icon" src="{{ asset('images/team/aqil.jpg') }}" alt="Muhamad Aqil" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid var(--primary); margin: 0 auto 10px; display: block;">
-            <div class="team-name" style="font-weight: 500;">Muhamad Aqil</div>
-            <div class="team-id" style="color: var(--gray-400); font-size: 12px;">2215761</div>
-        </div>
-    </div>
-</div>
 @endsection

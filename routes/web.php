@@ -134,6 +134,10 @@ Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     // Announcements
     Route::get('/announcements/create', [App\Http\Controllers\Admin\AnnouncementController::class, 'create'])->name('announcements.create');
     Route::post('/announcements', [App\Http\Controllers\Admin\AnnouncementController::class, 'store'])->name('announcements.store');
+
+    // activities
+    Route::get('/sales', [\App\Http\Controllers\Admin\SalesController::class, 'index'])->name('sales');
+    Route::get('/sales/export', [\App\Http\Controllers\Admin\SalesController::class, 'export'])->name('sales.export');
 });
 
 // Contact form (public)
